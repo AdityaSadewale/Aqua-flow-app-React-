@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Heart, Star, Zap, Shell, Wind, Coffee, Sun, Moon } from 'lucide-react';
 
+
 export function Benefits() {
   const cards = [
     { 
